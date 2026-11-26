@@ -1,6 +1,6 @@
 {
     "name": "nurtur",
-    "version": "0.4.0",
-    "description": "Nurtur's tools for Claude: import an estate agency's existing website into Nurtur Websites, from its setup wizard, and edit live sites by talking them through.",
+    "version": "0.5.0",
+    "description": "Nurtur's tools for Claude: import an estate agency's existing website into Nurtur Websites, from its setup wizard, edit live sites by talking them through, and import and refine a site against the original in a cloud session.",
     "author": { "name": "Nurtur" }
 }
