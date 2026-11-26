@@ -74,7 +74,7 @@ Before moving on, check the content and media came across. Open the site with `o
 ## 6. Refine
 
 1. Open the site with `open_site`, giving its id, for its key, and read `get_site` for its name, `preview_url`, `admin_url` and `source_url`.
-2. Make a work folder for screenshots and the register, `$HOME/nurtur-refine/<site id>`, and get its full path (`echo "$HOME/nurtur-refine/<site id>"`). Get the browser's full path too: `echo "${CLAUDE_SKILL_DIR}/browser.cjs"`.
+2. Make a work folder for screenshots and the register, `$HOME/nurtur-refine/<site id>`, and get its full path (`echo "$HOME/nurtur-refine/<site id>"`). Get the browser's full path too: `echo "${CLAUDE_SKILL_DIR}/browser.cjs"`. The refinement sees pages only through this headless browser, never Claude in Chrome or any other browser tool, even if one is connected.
 3. Run the Workflow tool with `scriptPath` set to `${CLAUDE_PLUGIN_ROOT}/workflows/refine-site.js`, and `args` as a JSON object (not a string):
 
    ```json
